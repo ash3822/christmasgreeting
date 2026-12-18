@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Magical Christmas 2026 🎄</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --gold: #ffe39a;
+  --red: #e83e53;
+  --green: #2dd39b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: radial-gradient(
+    ellipse at 50% 65%,
+    #224c47 0%,
+    #102a35 40%,
+    #071322 85%
+  );
+  color: white;
+  font-family: 'Outfit', Arial, sans-serif;
+  text-align: center;
+}
+
+/* SNOW */
+
+#snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -20px;
+  color: white;
+  opacity: .8;
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translate3d(35px, 110vh, 0)
+               rotate(360deg);
+  }
+}
+
+/* MAIN APP */
+
+.app {
+  position: relative;
+  z-index: 2;
+  max-width: 1050px;
+  margin: auto;
+  padding: 22px 20px 60px;
+}
+
+/* HEADER */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.sound-btn {
+  border: 1px solid #ffffff35;
+  background: #ffffff10;
+  backdrop-filter: blur(8px);
+  color: white;
+  padding: 10px 17px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.sound-btn:hover {
+  background: #ffffff24;
+}
+
+/* TITLE */
+
+.eyebrow {
+  margin-top: 35px;
+  color: #f9ce89;
+  font-size: 12px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(65px, 12vw, 120px);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--gold);
+  text-shadow:
+    0 0 18px #ffba476c,
+    0 0 65px #ffbe4430;
+  margin: 8px auto 0;
+}
+
+.year {
+  color: #fff5d5;
+  letter-spacing: 12px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 18px auto 0;
+  color: #d3e4e5;
+  max-width: 520px;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* CHRISTMAS TREE */
+
+.scene {
+  width: 100%;
+  height: 385px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.halo {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #d9be7740 0%,
+    #42ba9560 30%,
+    transparent 70%
+  );
+  filter: blur(26px);
+}
+
+.tree {
+  width: 300px;
+  height: 360px;
+  position: relative;
+  filter: drop-shadow(0 10px 25px #0007);
+}
+
+.star {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 48px;
+  z-index: 6;
+  color: #ffe081;
+  text-shadow:
+    0 0 15px gold,
+    0 0 30px orange;
+  animation: sparkle 2s infinite alternate;
+}
+
+@keyframes sparkle {
+  from {
+    filter: brightness(1);
+  }
+  to {
+    filter: brightness(1.5);
+  }
+}
+
+.branch {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: solid transparent;
+  border-right: solid transparent;
+  border-bottom: solid #096946;
+  filter: drop-shadow(0 5px 3px #001f1f5c);
+}
+
+.b1 {
+  top: 35px;
+  border-left-width: 65px;
+  border-right-width: 65px;
+  border-bottom-width: 115px;
+  z-index: 3;
+}
+
+.b2 {
+  top: 85px;
+  border-left-width: 102px;
+  border-right-width: 102px;
+  border-bottom-width: 155px;
+  border-bottom-color: #08744c;
+  z-index: 2;
+}
+
+.b3 {
+  top: 145px;
+  border-left-width: 140px;
+  border-right-width: 140px;
+  border-bottom-width: 175px;
+  border-bottom-color: #096442;
+  z-index: 1;
+}
+
+.trunk {
+  position: absolute;
+  width: 34px;
+  height: 55px;
+  background: #744327;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 4px;
+}
+
+/* TREE ORNAMENTS */
+
+.ornament {
+  position: absolute;
+  z-index: 5;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  box-shadow: 0 0 12px currentColor;
+  animation: twinkle 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: .55;
+    transform: scale(.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.red {
+  background: #ff5460;
+  color: #ff5460;
+}
+
+.gold {
+  background: #ffd66d;
+  color: #ffd66d;
+}
+
+.blue {
+  background: #62ddff;
+  color: #62ddff;
+}
+
+.pink {
+  background: #ff83be;
+  color: #ff83be;
+}
+
+.o1 { top: 103px; left: 134px; }
+.o2 { top: 150px; left: 105px; animation-delay: .3s; }
+.o3 { top: 164px; left: 182px; animation-delay: .8s; }
+.o4 { top: 203px; left: 143px; }
+.o5 { top: 232px; left: 71px; animation-delay: .7s; }
+.o6 { top: 245px; left: 220px; animation-delay: .2s; }
+.o7 { top: 278px; left: 110px; animation-delay: 1s; }
+.o8 { top: 289px; left: 186px; }
+.o9 { top: 214px; left: 192px; }
+.o10 { top: 270px; left: 239px; }
+
+/* GIFTS */
+
+.gift {
+  position: absolute;
+  bottom: 18px;
+  z-index: 7;
+  font-size: 46px;
+  cursor: pointer;
+  transition: transform .3s;
+  border: 0;
+  background: transparent;
+}
+
+.gift:hover {
+  transform: translateY(-12px) rotate(-8deg);
+}
+
+.gift-left {
+  left: calc(50% - 135px);
+}
+
+.gift-right {
+  left: calc(50% + 65px);
+}
+
+.ground {
+  height: 25px;
+  width: 340px;
+  border-radius: 50%;
+  background: #ffffff17;
+  filter: blur(10px);
+  position: absolute;
+  bottom: 13px;
+}
+
+/* COUNTDOWN */
+
+.countdown-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #e9d2a4;
+  margin-top: 15px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px auto 25px;
+}
+
+.time-box {
+  width: 71px;
+  padding: 12px 6px;
+  border: 1px solid #f8d99535;
+  border-radius: 12px;
+  background: #ffffff0c;
+  backdrop-filter: blur(8px);
+}
+
+.time-box strong {
+  display: block;
+  font-size: 25px;
+  color: var(--gold);
+}
+
+.time-box span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #bcd4d1;
+}
+
+/* BUTTONS */
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 23px 0;
+}
+
+.btn {
+  border: 0;
+  border-radius: 30px;
+  padding: 15px 25px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform .2s,
+    box-shadow .2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.primary {
+  background: linear-gradient(
+    135deg,
+    #ffe5a0,
+    #eab55e
+  );
+  color: #33230d;
+  box-shadow: 0 4px 25px #eeb95443;
+}
+
+.secondary {
+  background: #ffffff14;
+  color: #fff;
+  border: 1px solid #ffffff3b;
+}
+
+/* CHRISTMAS MESSAGE */
+
+.message-card {
+  max-width: 580px;
+  margin: 30px auto;
+  padding: 30px 25px;
+  background: linear-gradient(
+    145deg,
+    #ffffff13,
+    #ffffff05
+  );
+  border: 1px solid #f7d08d40;
+  border-radius: 23px;
+  box-shadow: 0 15px 50px #0003;
+  backdrop-filter: blur(12px);
+}
+
+.message-card .icon {
+  font-size: 30px;
+}
+
+.message-card h2 {
+  font-family: 'Great Vibes', cursive;
+  color: var(--gold);
+  font-size: 38px;
+  font-weight: 400;
+  margin: 9px 0;
+}
+
+.message-card p {
+  line-height: 1.9;
+  color: #d3e3df;
+  font-size: 14px;
+}
+
+.signature {
+  color: var(--gold);
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  margin-top: 15px;
+}
+
+/* PERSONALISATION */
+
+.personalise {
+  max-width: 480px;
+  margin: 35px auto;
+}
+
+.personalise h3 {
+  color: var(--gold);
+  font-size: 19px;
+  margin-bottom: 9px;
+}
+
+.personalise p {
+  color: #b9d1cd;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #ffffff40;
+  background: #ffffff12;
+  border-radius: 12px;
+  color: white;
+  font-family: inherit;
+  outline: none;
+}
+
+input::placeholder {
+  color: #b5c9c5;
+}
+
+input:focus {
+  border-color: var(--gold);
+}
+
+footer {
+  color: #9dbbb7;
+  font-size: 12px;
+  margin-top: 40px;
+}
+
+/* GIFT POPUP */
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 30;
+  inset: 0;
+  background: #000b;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-box {
+  background: linear-gradient(
+    145deg,
+    #204b46,
+    #10272e
+  );
+  border: 1px solid #eac98377;
+  padding: 35px 25px;
+  border-radius: 24px;
+  max-width: 440px;
+  width: 100%;
+  box-shadow:
+    0 20px 70px #0009,
+    0 0 50px #ffd67320;
+  animation: appear .35s ease-out;
+}
+
+@keyframes appear {
+  from {
+    transform: scale(.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-box .emoji {
+  font-size: 72px;
+  margin-bottom: 12px;
+}
+
+.modal-box h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.modal-box p {
+  color: #dfebe9;
+  line-height: 1.8;
+  margin: 14px 0 25px;
+}
+
+/* CONFETTI */
+
+.confetti {
+  position: fixed;
+  pointer-events: none;
+  width: 9px;
+  height: 13px;
+  z-index: 40;
+  animation: confettiFall 2.5s linear forwards;
+}
+
+@keyframes confettiFall {
+  to {
+    transform: translateY(100vh)
+               rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 520px) {
+
+  .app {
+    padding: 18px 14px 40px;
+  }
+
+  .scene {
+    transform: scale(.88);
+    margin: -12px auto;
+  }
+
+  .year {
+    font-size: 22px;
+  }
+
+  .eyebrow {
+    letter-spacing: 3px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-row .btn {
+    width: 100%;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  #snow {
+    display: none;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SNOW -->
+
+<div id="snow" aria-hidden="true"></div>
+
+<main class="app">
+
+<!-- HEADER -->
+
+<header class="topbar">
+
+  <div class="brand">
+    ✦ THE MAGIC OF CHRISTMAS
+  </div>
+
+  <button
+    class="sound-btn"
+    id="soundBtn"
+    type="button"
+  >
+    🎶 Play Jingle Bells
+  </button>
+
+  <!-- CHRISTMAS MUSIC -->
+
+  <audio
+    id="christmasMusic"
+    preload="auto"
+    loop
+  >
+    <source
+      src="jingle-bells.mp3"
+      type="audio/mpeg"
+    >
+    Your browser does not support audio.
+  </audio>
+
+</header>
+
+<!-- MAIN GREETING -->
+
+<div class="eyebrow">
+  ✧ The most wonderful time of the year ✧
+</div>
+
+<h1>Merry Christmas</h1>
+
+<div class="year">
+  ✦ 2026 ✦
+</div>
+
+<p class="subtitle">
+  May your heart be filled with love,
+  your home with laughter,
+  and your life with the beautiful
+  magic of Christmas.
+</p>
+
+<!-- CHRISTMAS TREE -->
+
+<section
+  class="scene"
+  aria-label="Decorated Christmas tree"
+>
+
+  <div class="halo"></div>
+
+  <div class="tree">
+
+    <div class="star">★</div>
+
+    <div class="trunk"></div>
+
+    <div class="branch b3"></div>
+    <div class="branch b2"></div>
+    <div class="branch b1"></div>
+
+    <div class="ornament red o1"></div>
+    <div class="ornament gold o2"></div>
+    <div class="ornament blue o3"></div>
+    <div class="ornament pink o4"></div>
+    <div class="ornament gold o5"></div>
+    <div class="ornament red o6"></div>
+    <div class="ornament blue o7"></div>
+    <div class="ornament pink o8"></div>
+    <div class="ornament gold o9"></div>
+    <div class="ornament red o10"></div>
+
+  </div>
+
+  <!-- PRESENTS -->
+
+  <button
+    class="gift gift-left"
+    type="button"
+    onclick="openGift()"
+    aria-label="Open present"
+  >
+    🎁
+  </button>
+
+  <button
+    class="gift gift-right"
+    type="button"
+    onclick="openGift()"
+    aria-label="Open present"
+  >
+    🎁
+  </button>
+
+  <div class="ground"></div>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<div class="countdown-label">
+  COUNTDOWN TO CHRISTMAS
+</div>
+
+<div
+  class="countdown"
+  aria-label="Christmas countdown"
+>
+
+  <div class="time-box">
+    <strong id="days">00</strong>
+    <span>DAYS</span>
+  </div>
+
+  <div class="time-box">
+    <strong id="hours">00</strong>
+    <span>HOURS</span>
+  </div>
+
+  <div class="time-box">
+    <strong id="minutes">00</strong>
+    <span>MINUTES</span>
+  </div>
+
+  <div class="time-box">
+    <strong id="seconds">00</strong>
+    <span>SECONDS</span>
+  </div>
+
+</div>
+
+<!-- ACTION BUTTONS -->
+
+<div class="actions">
+
+  <button
+    class="btn primary"
+    type="button"
+    onclick="openGift()"
+  >
+    🎁 Open Your Surprise
+  </button>
+
+  <button
+    class="btn secondary"
+    type="button"
+    onclick="celebrate()"
+  >
+    ✨ Spread Christmas Magic
+  </button>
+
+</div>
+
+<!-- CHRISTMAS WISH -->
+
+<section class="message-card">
+
+  <div class="icon">💌</div>
+
+  <h2>A Little Christmas Wish</h2>
+
+  <p id="greetingText">
+
+    This Christmas, I wish you endless happiness,
+    peaceful moments, unforgettable memories,
+    and all the love your heart can hold.
+
+    <br><br>
+
+    May every twinkling light remind you
+    how special you are.
+
+    Here's to beautiful beginnings
+    and magical moments!
+
+  </p>
+
+  <div class="signature">
+    With Love ❤️
+  </div>
+
+</section>
+
+<!-- PERSONALISE GREETING -->
+
+<section class="personalise">
+
+  <h3>
+    ✨ Make It Personal
+  </h3>
+
+  <p>
+    Enter someone's name to create
+    a special Christmas greeting!
+  </p>
+
+  <div class="input-row">
+
+    <input
+      type="text"
+      id="nameInput"
+      maxlength="40"
+      placeholder="Enter a special name..."
+      aria-label="Recipient's name"
+    >
+
+    <button
+      class="btn primary"
+      type="button"
+      onclick="personalise()"
+    >
+      💖 Create Wish
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  ✨ Made with love, joy
+  &amp; a little Christmas magic ✨
+
+  <br><br>
+
+  Merry Christmas
+  &amp; Happy New Year! 🎄
+
+</footer>
+
+</main>
+
+<!-- SURPRISE POPUP -->
+
+<div
+  class="modal"
+  id="giftModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modalTitle"
+>
+
+  <div class="modal-box">
+
+    <div class="emoji">
+      🎅🎁✨
+    </div>
+
+    <h2 id="modalTitle">
+      Surprise!
+    </h2>
+
+    <p id="modalMessage">
+
+      You are one of the wonderful gifts
+      this world has received.
+
+      May your Christmas sparkle with love,
+      happiness, and beautiful surprises!
+
+      ❤️
+
+    </p>
+
+    <button
+      class="btn primary"
+      type="button"
+      id="closeGiftBtn"
+      onclick="closeGift()"
+    >
+      ❤️ Thank You!
+    </button>
+
+  </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* ======================================
+   REDUCED MOTION
+====================================== */
+
+const reduceMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+
+/* ======================================
+   FALLING SNOW
+====================================== */
+
+function createSnow() {
+
+  if (reduceMotion) return;
+
+  const snow = document.getElementById("snow");
+
+  for (let i = 0; i < 65; i++) {
+
+    const flake = document.createElement("span");
+
+    flake.className = "snowflake";
+
+    flake.textContent =
+      Math.random() > 0.6 ? "❄" : "•";
+
+    flake.style.left =
+      Math.random() * 100 + "%";
+
+    flake.style.fontSize =
+      (5 + Math.random() * 14) + "px";
+
+    flake.style.opacity =
+      .3 + Math.random() * .7;
+
+    flake.style.animationDuration =
+      (6 + Math.random() * 12) + "s";
+
+    flake.style.animationDelay =
+      (-Math.random() * 18) + "s";
+
+    snow.appendChild(flake);
+
+  }
+
+}
+
+
+/* ======================================
+   CHRISTMAS COUNTDOWN
+====================================== */
+
+function updateCountdown() {
+
+  const now = new Date();
+
+  let target = new Date(
+    now.getFullYear(),
+    11,
+    25
+  );
+
+  const christmasEnd = new Date(
+    now.getFullYear(),
+    11,
+    26
+  );
+
+  if (now >= christmasEnd) {
+
+    target = new Date(
+      now.getFullYear() + 1,
+      11,
+      25
+    );
+
+  }
+
+  const diff = Math.max(
+    0,
+    target - now
+  );
+
+  const days = Math.floor(
+    diff / 86400000
+  );
+
+  const hours = Math.floor(
+    (diff / 3600000) % 24
+  );
+
+  const minutes = Math.floor(
+    (diff / 60000) % 60
+  );
+
+  const seconds = Math.floor(
+    (diff / 1000) % 60
+  );
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+}
+
+
+/* ======================================
+   CHRISTMAS CONFETTI
+====================================== */
+
+function celebrate() {
+
+  if (reduceMotion) return;
+
+  const colours = [
+    "#ffe59b",
+    "#ff5367",
+    "#5bdfbc",
+    "#ffffff",
+    "#8fbeff"
+  ];
+
+  for (let i = 0; i < 90; i++) {
+
+    const piece = document.createElement("div");
+
+    piece.className = "confetti";
+
+    piece.style.left =
+      Math.random() * 100 + "vw";
+
+    piece.style.top = "-20px";
+
+    piece.style.background =
+      colours[
+        Math.floor(
+          Math.random() * colours.length
+        )
+      ];
+
+    piece.style.animationDelay =
+      Math.random() * .9 + "s";
+
+    piece.style.animationDuration =
+      (1.8 + Math.random() * 2) + "s";
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => {
+      piece.remove();
+    }, 4200);
+
+  }
+
+}
+
+
+/* ======================================
+   CHRISTMAS GIFT POPUP
+====================================== */
+
+const giftModal =
+  document.getElementById("giftModal");
+
+let previousFocus = null;
+
+function openGift() {
+
+  previousFocus = document.activeElement;
+
+  giftModal.classList.add("show");
+
+  document.getElementById("closeGiftBtn").focus();
+
+  celebrate();
+
+}
+
+function closeGift() {
+
+  giftModal.classList.remove("show");
+
+  if (previousFocus && previousFocus.focus) {
+    previousFocus.focus();
+  }
+
+}
+
+giftModal.addEventListener(
+  "click",
+  function(event) {
+
+    if (event.target === this) {
+      closeGift();
+    }
+
+  }
+);
+
+document.addEventListener(
+  "keydown",
+  function(event) {
+
+    if (event.key === "Escape") {
+      closeGift();
+    }
+
+    if (
+      event.key === "Tab" &&
+      giftModal.classList.contains("show")
+    ) {
+      event.preventDefault();
+      document.getElementById("closeGiftBtn").focus();
+    }
+
+  }
+);
+
+
+/* ======================================
+   PERSONALISED CHRISTMAS GREETING
+====================================== */
+
+function personalise() {
+
+  const nameInput =
+    document.getElementById("nameInput");
+
+  const name = nameInput.value.trim();
+
+  if (!name) {
+
+    alert("Please enter a name first! 🎄");
+
+    nameInput.focus();
+
+    return;
+
+  }
+
+  const greeting =
+    document.getElementById("greetingText");
+
+  greeting.textContent =
+    "Dear " + name + ", 🎄❤️\n\n" +
+
+    "Wishing you a Christmas filled with " +
+    "magical moments, beautiful memories " +
+    "and endless happiness. " +
+
+    "May your dreams shine as brightly " +
+    "as the Christmas stars! " +
+
+    "You deserve all the love and joy " +
+    "in the world. ✨🎁";
+
+  greeting.style.whiteSpace = "pre-line";
+
+  document.getElementById(
+    "modalTitle"
+  ).textContent =
+    "Merry Christmas, " + name + "!";
+
+  document.getElementById(
+    "modalMessage"
+  ).textContent =
+    "May your holidays be full of warmth, " +
+    "laughter, good fortune and wonderful " +
+    "surprises. You are truly special! ❤️";
+
+  openGift();
+
+}
+
+document.getElementById(
+  "nameInput"
+).addEventListener(
+  "keydown",
+  function(event) {
+
+    if (event.key === "Enter") {
+      personalise();
+    }
+
+  }
+);
+
+
+/* ======================================
+   CHRISTMAS MUSIC PLAYER
+   AUTOPLAY + FIRST INTERACTION
+====================================== */
+
+const christmasMusic =
+  document.getElementById("christmasMusic");
+
+const soundBtn =
+  document.getElementById("soundBtn");
+
+christmasMusic.volume = 0.6;
+
+let musicWasStarted = false;
+let autoplayBlocked = false;
+
+
+/* --------------------------------------
+   PLAY MUSIC
+-------------------------------------- */
+
+async function startChristmasMusic() {
+
+  if (!christmasMusic.paused) {
+    return;
+  }
+
+  try {
+
+    await christmasMusic.play();
+
+    musicWasStarted = true;
+    autoplayBlocked = false;
+
+    soundBtn.textContent =
+      "⏸️ Pause Jingle Bells";
+
+  } catch (error) {
+
+    console.log(
+      "Music playback not allowed:",
+      error.name
+    );
+
+    if (error.name === "NotAllowedError") {
+
+      autoplayBlocked = true;
+
+      soundBtn.textContent =
+        "🎶 Tap to Play Jingle Bells";
+
+    } else if (error.name !== "AbortError") {
+
+      soundBtn.textContent =
+        "🎶 Music unavailable";
+
+    }
+
+  }
+
+}
+
+
+/* --------------------------------------
+   PAUSE / PLAY BUTTON
+-------------------------------------- */
+
+soundBtn.addEventListener(
+  "click",
+  async function() {
+
+    if (christmasMusic.paused) {
+
+      await startChristmasMusic();
+
+    } else {
+
+      christmasMusic.pause();
+
+    }
+
+  }
+);
+
+
+/* --------------------------------------
+   AUTOMATIC BUTTON UPDATES
+-------------------------------------- */
+
+christmasMusic.addEventListener(
+  "play",
+  function() {
+
+    musicWasStarted = true;
+    autoplayBlocked = false;
+
+    soundBtn.textContent =
+      "⏸️ Pause Jingle Bells";
+
+    removeFirstInteractionListeners();
+
+  }
+);
+
+christmasMusic.addEventListener(
+  "pause",
+  function() {
+
+    soundBtn.textContent =
+      "🎶 Play Jingle Bells";
+
+  }
+);
+
+
+/* --------------------------------------
+   MUSIC FILE ERROR HANDLING
+-------------------------------------- */
+
+christmasMusic.addEventListener(
+  "error",
+  function() {
+
+    console.error(
+      "Unable to load jingle-bells.mp3"
+    );
+
+    soundBtn.textContent =
+      "🎶 Music unavailable";
+
+  }
+);
+
+
+/* --------------------------------------
+   ATTEMPT AUTOPLAY ON PAGE LOAD
+-------------------------------------- */
+
+window.addEventListener(
+  "load",
+  function() {
+
+    startChristmasMusic();
+
+  }
+);
+
+
+/* --------------------------------------
+   PLAY ON FIRST USER INTERACTION
+   IF AUTOPLAY WAS BLOCKED
+-------------------------------------- */
+
+function playOnFirstInteraction(event) {
+
+  // Don't interfere with the music button.
+
+  if (
+    event.target instanceof Element &&
+    event.target.closest("#soundBtn")
+  ) {
+    return;
+  }
+
+  // Never restart after the visitor has
+  // already played or paused the music.
+
+  if (musicWasStarted) {
+    removeFirstInteractionListeners();
+    return;
+  }
+
+  if (christmasMusic.paused) {
+    startChristmasMusic();
+  }
+
+}
+
+
+/* --------------------------------------
+   REMOVE INTERACTION LISTENERS
+-------------------------------------- */
+
+function removeFirstInteractionListeners() {
+
+  document.removeEventListener(
+    "pointerdown",
+    playOnFirstInteraction
+  );
+
+  document.removeEventListener(
+    "keydown",
+    playOnFirstInteraction
+  );
+
+}
+
+
+/* --------------------------------------
+   REGISTER FIRST INTERACTION
+-------------------------------------- */
+
+document.addEventListener(
+  "pointerdown",
+  playOnFirstInteraction
+);
+
+document.addEventListener(
+  "keydown",
+  playOnFirstInteraction
+);
+
+
+/* ======================================
+   START CHRISTMAS MAGIC
+====================================== */
+
+    startChristmasMusic();
+createSnow();
+
+updateCountdown();
+
+setInterval(
+  updateCountdown,
+  1000
+);
+
+console.log(
+  "🎄 Magical Christmas 2026 is ready!"
+);
+
+</script>
+
+</body>
+</html>
